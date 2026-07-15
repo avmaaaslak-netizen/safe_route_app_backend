@@ -1,0 +1,12 @@
+streamlit
+osmnx
+networkx
+folium
+streamlit-folium
+pandas
+numpy
+scipy
+geopy
+fastapi
+uvicorn
+pydantic
